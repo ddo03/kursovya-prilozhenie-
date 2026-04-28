@@ -1,0 +1,35 @@
+﻿<Page x:Class="kursovya.Views.MyReviewsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Мои отзывы" Background="#F4F6F9">
+
+    <Grid Margin="12">
+        <ScrollViewer>
+            <ItemsControl x:Name="ReviewsItemsControl">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Background="White" CornerRadius="10" Margin="0,0,0,12" Padding="15">
+                            <StackPanel>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock FontWeight="SemiBold" FontSize="14" Foreground="#2C3E50">
+                                        <Run Text="{Binding BikeName}"/>
+                                    </TextBlock>
+                                    <TextBlock Text=" • " Foreground="#BDC3C7" Margin="8,0"/>
+                                    <TextBlock FontSize="11" Foreground="#95A5A6" Text="{Binding Date, StringFormat=dd.MM.yyyy}"/>
+                                </StackPanel>
+                                <TextBlock Foreground="#F39C12" FontSize="13" Margin="0,8,0,0">
+                                    <TextBlock.Text>
+                                        <MultiBinding StringFormat="{}{0}★">
+                                            <Binding Path="Rating"/>
+                                        </MultiBinding>
+                                    </TextBlock.Text>
+                                </TextBlock>
+                                <TextBlock Text="{Binding Comment}" TextWrapping="Wrap" FontSize="13" Foreground="#555" Margin="0,10,0,0"/>
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </Grid>
+</Page>

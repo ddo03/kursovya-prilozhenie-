@@ -1,0 +1,42 @@
+﻿<Window x:Class="kursovya.Views.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ВелоПрокат" Height="520" Width="520"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None" AllowsTransparency="True"
+        Background="Transparent">
+
+    <Border Background="White" CornerRadius="12" Margin="10" BorderBrush="#E0E0E0" BorderThickness="1">
+        <Grid Margin="25">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Кнопка закрытия окна -->
+            <Button Grid.Row="0" Content="✕" HorizontalAlignment="Right" Width="30" Height="30" Background="Transparent" BorderThickness="0" FontSize="16" Foreground="#999" Click="ButtonClose_Click" Cursor="Hand"/>
+
+            <TextBlock Grid.Row="1" Text="Вело Прокат" FontSize="26" FontWeight="SemiBold" Foreground="#2C3E50" HorizontalAlignment="Center" Margin="0,10,0,15"/>
+            <TextBlock Grid.Row="2" Text="Войдите в свой аккаунт" FontSize="14" Foreground="#7F8C8D" HorizontalAlignment="Center" Margin="0,0,0,25"/>
+
+            <TextBlock Grid.Row="3" Text="Логин" FontSize="13" Foreground="#555" Margin="0,0,0,5"/>
+            <TextBox x:Name="txtUsername" Grid.Row="4" Height="42" FontSize="14" Padding="12,0" Margin="0,0,0,15" BorderBrush="#DCDFE3" BorderThickness="1" Background="#F8F9FA"/>
+
+            <TextBlock Grid.Row="5" Text="Пароль" FontSize="13" Foreground="#555" Margin="0,0,0,5"/>
+            <PasswordBox x:Name="txtPassword" Grid.Row="6" Height="42" FontSize="14" Padding="12,0" Margin="0,0,0,30" BorderBrush="#DCDFE3" BorderThickness="1" Background="#F8F9FA"/>
+
+            <StackPanel Grid.Row="7" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,20">
+                <Button x:Name="btnLogin" Content="Войти" Width="146" Height="44" FontSize="14" FontWeight="SemiBold" Background="#3498DB" Foreground="White" Margin="0,0,15,0" Click="BtnLogin_Click" Cursor="Hand"/>
+                <Button x:Name="btnRegister" Content="Регистрация" Width="140" Height="44" FontSize="14" Background="Transparent" BorderBrush="#3498DB" BorderThickness="1" Foreground="#3498DB" Click="BtnRegister_Click" Cursor="Hand"/>
+            </StackPanel>
+
+            <TextBlock Grid.Row="7" Text="Тестовые данные: client / 123 | admin / admin" FontSize="11" Foreground="#95A5A6" HorizontalAlignment="Center" Margin="0,32,0,0" Width="0"/>
+        </Grid>
+    </Border>
+</Window>

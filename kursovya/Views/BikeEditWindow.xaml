@@ -1,0 +1,69 @@
+﻿<Window x:Class="kursovya.Views.BikeEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Велосипед" Height="600" Width="460"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="None" AllowsTransparency="True"
+        Background="Transparent">
+
+    <Border Background="White" CornerRadius="12" Margin="10" BorderBrush="#E0E0E0" BorderThickness="1">
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto" MinHeight="43"/>
+                <RowDefinition Height="0*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Кнопка закрытия -->
+            <Button Grid.Row="0" Content="✕" HorizontalAlignment="Left" Width="30" Background="Transparent" BorderThickness="0" FontSize="16" Foreground="#999" Click="ButtonClose_Click" Cursor="Hand" Margin="368,0,0,0"/>
+
+            <!-- Заголовок (меняется в коде) -->
+            <TextBlock x:Name="txtTitle" Grid.Row="1" Text="Добавление велосипеда" FontSize="18" FontWeight="SemiBold" Foreground="#2C3E50" Margin="0,10,0,15"/>
+
+            <TextBlock Grid.Row="1" Text="Модель" FontSize="12" Foreground="#555" Margin="0,49,0,3" Grid.RowSpan="2"/>
+            <TextBox x:Name="txtModel" Grid.Row="2" FontSize="13" Padding="10,0" Margin="0,19,0,12" BorderBrush="#DCDFE3" BorderThickness="1" Background="#F8F9FA" Grid.RowSpan="2"/>
+
+            <TextBlock Grid.Row="3" Text="Тип" FontSize="12" Foreground="#555" Margin="0,31,0,3" Grid.RowSpan="2"/>
+            <ComboBox x:Name="cmbType" Grid.Row="4" FontSize="13" Margin="0,19,0,12" Grid.RowSpan="2">
+                <ComboBoxItem Content="Городской"/>
+                <ComboBoxItem Content="Горный"/>
+                <ComboBoxItem Content="Спортивный"/>
+                <ComboBoxItem Content="Гибридный"/>
+                <ComboBoxItem Content="Женский"/>
+                <ComboBoxItem Content="Электро"/>
+                <ComboBoxItem Content="Детский"/>
+            </ComboBox>
+
+            <TextBlock Grid.Row="6" Text="Цена за час (₽)" FontSize="12" Foreground="#555" Margin="0,0,0,3"/>
+            <TextBox x:Name="txtPricePerHour" Grid.Row="7" FontSize="13" Padding="10,0" Margin="0,0,0,12" BorderBrush="#DCDFE3" BorderThickness="1" Background="#F8F9FA"/>
+
+            <TextBlock Grid.Row="8" Text="Цена за день (₽)" FontSize="12" Foreground="#555" Margin="0,0,0,3"/>
+            <TextBox x:Name="txtPricePerDay" Grid.Row="9" FontSize="13" Padding="10,0" Margin="0,0,0,12" BorderBrush="#DCDFE3" BorderThickness="1" Background="#F8F9FA"/>
+
+            <TextBlock Grid.Row="9" Text="Локация" FontSize="12" Foreground="#555" Margin="0,31,0,3" Grid.RowSpan="2"/>
+            <TextBox x:Name="txtLocation" Grid.Row="10" FontSize="13" Padding="10,0" Margin="0,19,0,12" BorderBrush="#DCDFE3" BorderThickness="1" Background="#F8F9FA" Grid.RowSpan="2"/>
+
+            <TextBlock Grid.Row="11" Text="Описание" FontSize="12" Foreground="#555" Margin="0,31,0,3" Grid.RowSpan="2"/>
+            <TextBox x:Name="txtDescription" Grid.Row="12" TextWrapping="Wrap" FontSize="13" Padding="10,8" Margin="0,19,0,20" BorderBrush="#DCDFE3" BorderThickness="1" Background="#F8F9FA" Grid.RowSpan="2"/>
+
+            <!-- Кнопки -->
+            <StackPanel Grid.Row="14" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,5,0,0" Grid.RowSpan="2" Width="222">
+                <Button x:Name="btnSave" Content="Добавить" Width="110" Height="38" Background="#27AE60" Foreground="White" Margin="0,0,12,0" Click="BtnSave_Click" Cursor="Hand"/>
+                <Button x:Name="btnCancel" Content="Отмена" Width="100" Height="38" Background="Transparent" BorderBrush="#BDC3C7" BorderThickness="1" Foreground="#555" Click="BtnCancel_Click" Cursor="Hand"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>
